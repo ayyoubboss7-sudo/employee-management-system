@@ -82,16 +82,16 @@ _Built with Laravel and PHP._
 
 ### Dashboard
 
-![Employee Management Dashboard](screenshots/dashboard.png)
+![Dashboard](Screenshots/dashboard.png)
 
 ### Employee List
 
-![Employee List](screenshots/employees.png)
+![Employees](Screenshots/employees.png)
 
 ### Employee Management
 
-![Employee Management](screenshots/management.png)
+![Management](Screenshots/management.png)
 
 ### Add Employee
 
-![Add Employee](screenshots/add-employee.png)
+![Add Employee](Screenshots/add-employee.png)
